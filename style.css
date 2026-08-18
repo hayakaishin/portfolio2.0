@@ -1,4 +1,4 @@
-{section
+section{
 
  display: flex;
  justify-content: space-around;
@@ -9,7 +9,7 @@ margin-left: 11%
 
 #info{
 
-align-items:center
+align-items:center;
 width: 50%;
 padding: 10%;
 font-size: 200%
