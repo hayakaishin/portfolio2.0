@@ -32,4 +32,5 @@ h3{
 
 #milecont{
    display: flex;
+   justify-content:space-around;
 }
